@@ -1,0 +1,31 @@
+# Databases and generated index files (contain extracted pattern data)
+db/*.db
+db/*.pkl
+
+# Uploaded pattern PDFs (user data)
+data/patterns/*.pdf
+
+# Internal Claude Code prompt files
+claude_code_sewing_rag_prompt.md
+cowork_pattern_hunter_prompt.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Keep the db directory placeholder
+!db/.gitkeep
